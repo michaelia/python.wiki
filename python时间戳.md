@@ -1,3 +1,5 @@
+http://note.youdao.com/noteshare?id=a62f480b24f4d5b81da00f5c3d256f54
+文字链接比较好看
 1、python处理时间的time、datetime以及calendar等等
 2、python表示时间的方式：时间戳、格式化的时间字符串、元祖(struct_time 共九种元素)
 3、时间元组（localtime()、gmtime()）
